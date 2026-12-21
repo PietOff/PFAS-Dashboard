@@ -3,7 +3,7 @@
     {
       "source": "pfasApi_code",
       "codebase": "default",
-      "runtime": "nodejs20",
+      "runtime": "nodejs22",
       "ignore": [
         "node_modules",
         ".git",
