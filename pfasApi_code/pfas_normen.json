@@ -63,12 +63,12 @@
         "landbouwNatuur": 1.4
       },
       "omgevingsdienst": "Omgevingsdienst IJmond",
-      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet): voor hergebruik van grond binnen de regio Zuid-Kennemerland-IJmond is de lokale maximale waarde voor PFOS in de bovengrond (0–0,5 m-mv) 2,6 µg/kg ds. PFOA 1,9 en overige PFAS 1,4 volgen het landelijk kader, net als de ondergrond.",
+      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet), tabel 7 normeert per bodemlaag, niet per functie: voor hergebruik binnen het beheergebied geldt in de bovengrond (0–0,5 m-mv) voor álle functies maximaal PFOS 2,6 · PFOA 1,9 · overige PFAS 1,4 µg/kg ds; ondergrond (0,5–1,0 m-mv) PFOS 1,4 · PFOA 1,9 · overige 1,4. De tabelwaarden wonen/industrie (3,0/7,0/3,0) gelden alleen voor grond van buiten het beheergebied en grootschalige toepassing. In duingebied altijd aanvullend PFAS-onderzoek; grondwaterbeschermingsgebieden 0,1 als gebiedskwaliteit onbekend is.",
       "bronLink": "https://www.odijmond.nl/thema/bodem/pfas/",
       "bronDocument": "gmb-2024-126165",
       "bronDocumentTitel": "Nota Bodembeheer deelnemende gemeenten Omgevingsdienst IJmond",
       "bronDocumentDatum": "2024-03-21",
-      "geverifieerdOp": "2026-09-26"
+      "geverifieerdOp": "2026-12-21"
     },
     "Bloemendaal": {
       "regio": "Zuid-Kennemerland-IJmond",
@@ -88,12 +88,12 @@
         "landbouwNatuur": 1.4
       },
       "omgevingsdienst": "Omgevingsdienst IJmond",
-      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet): voor hergebruik van grond binnen de regio Zuid-Kennemerland-IJmond is de lokale maximale waarde voor PFOS in de bovengrond (0–0,5 m-mv) 2,6 µg/kg ds. PFOA 1,9 en overige PFAS 1,4 volgen het landelijk kader, net als de ondergrond.",
+      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet), tabel 7 normeert per bodemlaag, niet per functie: voor hergebruik binnen het beheergebied geldt in de bovengrond (0–0,5 m-mv) voor álle functies maximaal PFOS 2,6 · PFOA 1,9 · overige PFAS 1,4 µg/kg ds; ondergrond (0,5–1,0 m-mv) PFOS 1,4 · PFOA 1,9 · overige 1,4. De tabelwaarden wonen/industrie (3,0/7,0/3,0) gelden alleen voor grond van buiten het beheergebied en grootschalige toepassing. In duingebied altijd aanvullend PFAS-onderzoek; grondwaterbeschermingsgebieden 0,1 als gebiedskwaliteit onbekend is.",
       "bronLink": "https://www.odijmond.nl/thema/bodem/pfas/",
       "bronDocument": "gmb-2024-126183",
       "bronDocumentTitel": "Nota Bodembeheer deelnemende gemeenten Omgevingsdienst IJmond",
       "bronDocumentDatum": "2024-03-21",
-      "geverifieerdOp": "2026-09-26"
+      "geverifieerdOp": "2026-12-21"
     },
     "Bunnik": {
       "regio": "Utrecht, PFAS-zone B3",
@@ -119,6 +119,31 @@
       "bronDocumentTitel": "Nota bodembeheer / Beleidsnota PFAS (provincie Utrecht)",
       "bronDocumentDatum": "2022-10-20",
       "geverifieerdOp": "2026-09-26"
+    },
+    "Buren": {
+      "regio": "Rivierenland",
+      "pfos": {
+        "wonen": 3.0,
+        "industrie": 3.0,
+        "landbouwNatuur": 1.4
+      },
+      "pfoa": {
+        "wonen": 7.0,
+        "industrie": 7.0,
+        "landbouwNatuur": 2.8
+      },
+      "genx": {
+        "wonen": 3.0,
+        "industrie": 3.0,
+        "landbouwNatuur": 1.4
+      },
+      "omgevingsdienst": "Omgevingsdienst Rivierenland",
+      "opmerkingen": "Nota bodembeheer regio Rivierenland, door de raad van Buren vastgesteld op 9 december 2021: voor grond afkomstig van binnen de regio Rivierenland geldt bij toepassen op landbouw/natuur (boven grondwaterniveau, tot 0,5 m-mv) PFOA 2,8 µg/kg ds; PFOS en overige PFAS 1,4. Voor grond van buiten de regio en voor dieper toepassen geldt het landelijk kader.",
+      "bronLink": "https://api1.ibabs.eu/publicdownload.aspx?site=Buren&id=349d2577-06d2-4a36-b49a-46a4c8766f83",
+      "bronDocument": "gmb-2021-428289",
+      "bronDocumentTitel": "Nota bodembeheer regio Rivierenland",
+      "bronDocumentDatum": "2021-12-09",
+      "geverifieerdOp": "2026-12-21"
     },
     "Culemborg": {
       "regio": "Rivierenland",
@@ -294,12 +319,12 @@
         "landbouwNatuur": 1.4
       },
       "omgevingsdienst": "Omgevingsdienst IJmond",
-      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet): voor hergebruik van grond binnen de regio Zuid-Kennemerland-IJmond is de lokale maximale waarde voor PFOS in de bovengrond (0–0,5 m-mv) 2,6 µg/kg ds. PFOA 1,9 en overige PFAS 1,4 volgen het landelijk kader, net als de ondergrond.",
+      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet), tabel 7 normeert per bodemlaag, niet per functie: voor hergebruik binnen het beheergebied geldt in de bovengrond (0–0,5 m-mv) voor álle functies maximaal PFOS 2,6 · PFOA 1,9 · overige PFAS 1,4 µg/kg ds; ondergrond (0,5–1,0 m-mv) PFOS 1,4 · PFOA 1,9 · overige 1,4. De tabelwaarden wonen/industrie (3,0/7,0/3,0) gelden alleen voor grond van buiten het beheergebied en grootschalige toepassing. In duingebied altijd aanvullend PFAS-onderzoek; grondwaterbeschermingsgebieden 0,1 als gebiedskwaliteit onbekend is.",
       "bronLink": "https://www.odijmond.nl/thema/bodem/pfas/",
       "bronDocument": "gmb-2024-126214",
       "bronDocumentTitel": "Nota Bodembeheer deelnemende gemeenten Omgevingsdienst IJmond",
       "bronDocumentDatum": "2024-03-21",
-      "geverifieerdOp": "2026-09-26"
+      "geverifieerdOp": "2026-12-21"
     },
     "Heemstede": {
       "regio": "Zuid-Kennemerland-IJmond",
@@ -319,12 +344,12 @@
         "landbouwNatuur": 1.4
       },
       "omgevingsdienst": "Omgevingsdienst IJmond",
-      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet): voor hergebruik van grond binnen de regio Zuid-Kennemerland-IJmond is de lokale maximale waarde voor PFOS in de bovengrond (0–0,5 m-mv) 2,6 µg/kg ds. PFOA 1,9 en overige PFAS 1,4 volgen het landelijk kader, net als de ondergrond.",
+      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet), tabel 7 normeert per bodemlaag, niet per functie: voor hergebruik binnen het beheergebied geldt in de bovengrond (0–0,5 m-mv) voor álle functies maximaal PFOS 2,6 · PFOA 1,9 · overige PFAS 1,4 µg/kg ds; ondergrond (0,5–1,0 m-mv) PFOS 1,4 · PFOA 1,9 · overige 1,4. De tabelwaarden wonen/industrie (3,0/7,0/3,0) gelden alleen voor grond van buiten het beheergebied en grootschalige toepassing. In duingebied altijd aanvullend PFAS-onderzoek; grondwaterbeschermingsgebieden 0,1 als gebiedskwaliteit onbekend is.",
       "bronLink": "https://www.odijmond.nl/thema/bodem/pfas/",
       "bronDocument": "gmb-2024-126228",
       "bronDocumentTitel": "Nota Bodembeheer deelnemende gemeenten Omgevingsdienst IJmond",
       "bronDocumentDatum": "2024-03-21",
-      "geverifieerdOp": "2026-09-26"
+      "geverifieerdOp": "2026-12-21"
     },
     "Helmond": {
       "regio": "Helmond",
@@ -918,12 +943,12 @@
         "landbouwNatuur": 1.4
       },
       "omgevingsdienst": "Omgevingsdienst IJmond",
-      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet): voor hergebruik van grond binnen de regio Zuid-Kennemerland-IJmond is de lokale maximale waarde voor PFOS in de bovengrond (0–0,5 m-mv) 2,6 µg/kg ds. PFOA 1,9 en overige PFAS 1,4 volgen het landelijk kader, net als de ondergrond.",
+      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet), tabel 7 normeert per bodemlaag, niet per functie: voor hergebruik binnen het beheergebied geldt in de bovengrond (0–0,5 m-mv) voor álle functies maximaal PFOS 2,6 · PFOA 1,9 · overige PFAS 1,4 µg/kg ds; ondergrond (0,5–1,0 m-mv) PFOS 1,4 · PFOA 1,9 · overige 1,4. De tabelwaarden wonen/industrie (3,0/7,0/3,0) gelden alleen voor grond van buiten het beheergebied en grootschalige toepassing. In duingebied altijd aanvullend PFAS-onderzoek; grondwaterbeschermingsgebieden 0,1 als gebiedskwaliteit onbekend is.",
       "bronLink": "https://www.odijmond.nl/thema/bodem/pfas/",
       "bronDocument": "gmb-2024-126271",
       "bronDocumentTitel": "Nota Bodembeheer deelnemende gemeenten Omgevingsdienst IJmond",
       "bronDocumentDatum": "2024-03-21",
-      "geverifieerdOp": "2026-09-26"
+      "geverifieerdOp": "2026-12-21"
     },
     "Utrecht": {
       "regio": "Utrecht (gemeente)",
@@ -1016,12 +1041,12 @@
         "landbouwNatuur": 1.4
       },
       "omgevingsdienst": "Omgevingsdienst IJmond",
-      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet): voor hergebruik van grond binnen de regio Zuid-Kennemerland-IJmond is de lokale maximale waarde voor PFOS in de bovengrond (0–0,5 m-mv) 2,6 µg/kg ds. PFOA 1,9 en overige PFAS 1,4 volgen het landelijk kader, net als de ondergrond.",
+      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet), tabel 7 normeert per bodemlaag, niet per functie: voor hergebruik binnen het beheergebied geldt in de bovengrond (0–0,5 m-mv) voor álle functies maximaal PFOS 2,6 · PFOA 1,9 · overige PFAS 1,4 µg/kg ds; ondergrond (0,5–1,0 m-mv) PFOS 1,4 · PFOA 1,9 · overige 1,4. De tabelwaarden wonen/industrie (3,0/7,0/3,0) gelden alleen voor grond van buiten het beheergebied en grootschalige toepassing. In duingebied altijd aanvullend PFAS-onderzoek; grondwaterbeschermingsgebieden 0,1 als gebiedskwaliteit onbekend is.",
       "bronLink": "https://www.odijmond.nl/thema/bodem/pfas/",
       "bronDocument": "gmb-2024-126289",
       "bronDocumentTitel": "Nota Bodembeheer deelnemende gemeenten Omgevingsdienst IJmond",
       "bronDocumentDatum": "2024-03-21",
-      "geverifieerdOp": "2026-09-26"
+      "geverifieerdOp": "2026-12-21"
     },
     "Vijfheerenlanden": {
       "regio": "Utrecht, meerdere PFAS-zones",
@@ -1177,6 +1202,30 @@
         "pfoa.landbouwNatuur"
       ]
     },
+    "Woudenberg": {
+      "regio": "Woudenberg",
+      "pfos": {
+        "wonen": 3.0,
+        "industrie": 3.0,
+        "landbouwNatuur": 1.6
+      },
+      "pfoa": {
+        "wonen": 7.0,
+        "industrie": 7.0,
+        "landbouwNatuur": 3.0
+      },
+      "genx": {
+        "wonen": 3.0,
+        "industrie": 3.0,
+        "landbouwNatuur": 0.9
+      },
+      "opmerkingen": "Nota Bodembeheer en Bodemkwaliteitskaart, door de raad vastgesteld op 24 september 2020, hoofdstuk 5 (Beleidsregels voor PFAS): gebiedsspecifieke toepassingseisen bovengrond (0–0,5 m-mv) voor landbouw/natuur PFOA 3,0 · PFOS 1,6 · overige PFAS 0,9 µg/kg ds. Wonen en industrie volgen het landelijk kader; ondergrond (0,5–2,0 m-mv) alleen klasse landbouw/natuur (1,9/1,4/1,4).",
+      "bronLink": "https://gemeentebestuur.woudenberg.nl/Documenten/02-RB-Nota-Bodembeleid-en-Bodemkwaliteitskaart.pdf",
+      "bronDocument": "https://gemeentebestuur.woudenberg.nl/Vergaderingen/Raadscommissie/2021/13-januari/19:30/04-Nota-bodembeheer-met-correcties-tbv-raad-1.pdf",
+      "bronDocumentTitel": "Nota Bodembeheer en Bodemkwaliteitskaart gemeente Woudenberg",
+      "bronDocumentDatum": "2020-09-24",
+      "geverifieerdOp": "2026-12-21"
+    },
     "Zaltbommel": {
       "regio": "Rivierenland",
       "pfos": {
@@ -1220,12 +1269,12 @@
         "landbouwNatuur": 1.4
       },
       "omgevingsdienst": "Omgevingsdienst IJmond",
-      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet): voor hergebruik van grond binnen de regio Zuid-Kennemerland-IJmond is de lokale maximale waarde voor PFOS in de bovengrond (0–0,5 m-mv) 2,6 µg/kg ds. PFOA 1,9 en overige PFAS 1,4 volgen het landelijk kader, net als de ondergrond.",
+      "opmerkingen": "Nota bodembeheer deelnemende gemeenten Omgevingsdienst IJmond (in werking met de Omgevingswet), tabel 7 normeert per bodemlaag, niet per functie: voor hergebruik binnen het beheergebied geldt in de bovengrond (0–0,5 m-mv) voor álle functies maximaal PFOS 2,6 · PFOA 1,9 · overige PFAS 1,4 µg/kg ds; ondergrond (0,5–1,0 m-mv) PFOS 1,4 · PFOA 1,9 · overige 1,4. De tabelwaarden wonen/industrie (3,0/7,0/3,0) gelden alleen voor grond van buiten het beheergebied en grootschalige toepassing. In duingebied altijd aanvullend PFAS-onderzoek; grondwaterbeschermingsgebieden 0,1 als gebiedskwaliteit onbekend is.",
       "bronLink": "https://www.odijmond.nl/thema/bodem/pfas/",
       "bronDocument": "gmb-2024-126341",
       "bronDocumentTitel": "Nota Bodembeheer deelnemende gemeenten Omgevingsdienst IJmond",
       "bronDocumentDatum": "2024-03-21",
-      "geverifieerdOp": "2026-09-26"
+      "geverifieerdOp": "2026-12-21"
     },
     "Zeist": {
       "regio": "Utrecht, PFAS-zone B3",
@@ -1446,14 +1495,6 @@
       "bronLink": null,
       "geverifieerdOp": "2026-09-28"
     },
-    "Buren": {
-      "opmerkingen": "De Nota bodembeheer regio Rivierenland noemt Buren als deelnemer (PFOA landbouw/natuur 2,8 µg/kg ds voor grond uit de regio). Van Buren is alleen de terinzagelegging (februari 2021) gevonden, geen vaststellingsbesluit (nagezocht 2026-09-28). Het dashboard toont het landelijk kader; controleer bij de gemeente.",
-      "bronDocument": "gmb-2021-428289",
-      "bronDocumentTitel": "Nota bodembeheer regio Rivierenland",
-      "bronDocumentDatum": "2021-11-29",
-      "bronLink": null,
-      "geverifieerdOp": "2026-09-28"
-    },
     "Eemnes": {
       "opmerkingen": "De provinciale Beleidsnota PFAS Utrecht deelt deze gemeente in bij een PFAS-zone met lokale maximale waarden. Een vaststelling door deze gemeente is in de officiële bekendmakingen niet gevonden (nagezocht 2026-09-28); Leusden stelde dezelfde nota wel vast zonder aparte bekendmaking, dus dat bewijst niet dat die ontbreekt. Het dashboard toont het landelijk kader; controleer bij de gemeente of de RUD Utrecht.",
       "bronDocument": "gmb-2024-428959",
@@ -1470,21 +1511,13 @@
       "bronLink": null,
       "geverifieerdOp": "2026-09-28"
     },
-    "Woudenberg": {
-      "opmerkingen": "De provinciale Beleidsnota PFAS Utrecht deelt deze gemeente in bij een PFAS-zone met lokale maximale waarden. Een vaststelling door deze gemeente is in de officiële bekendmakingen niet gevonden (nagezocht 2026-09-28); Leusden stelde dezelfde nota wel vast zonder aparte bekendmaking, dus dat bewijst niet dat die ontbreekt. Het dashboard toont het landelijk kader; controleer bij de gemeente of de RUD Utrecht.",
-      "bronDocument": "gmb-2024-428959",
-      "bronDocumentTitel": "Nota bodembeheer werkgebied ODRU (zonering provincie Utrecht)",
-      "bronDocumentDatum": "2024-10-10",
-      "bronLink": null,
-      "geverifieerdOp": "2026-09-28"
-    },
     "Kapelle": {
-      "opmerkingen": "De Bodemkwaliteitskaart PFAS Bevelanden en Tholen geldt volgens de kaart zelf voor alle zes gemeenten van de regio (voor grond uit de regio, landbouw/natuur: PFOS 1,5), maar wordt door elke gemeente afzonderlijk vastgesteld. Een vaststelling door Kapelle is in de officiële bekendmakingen niet gevonden (nagezocht 2026-09-28). Het dashboard toont het landelijk kader; controleer bij de gemeente of de RUD Zeeland.",
+      "opmerkingen": "De Nota bodembeheer Kapelle 2023 is op 26 maart 2024 door de raad vastgesteld; de exacte PFAS-waarden uit die nota zijn nog niet uit de primaire tekst geverifieerd (nagezocht 2026-12-21). Het dashboard toont het landelijk kader; controleer de nota bij de gemeente of de RUD Zeeland voordat je hierop afgaat.",
       "bronDocument": "gmb-2020-304142",
       "bronDocumentTitel": "Bodemkwaliteitskaart PFAS Bevelanden en Tholen (vastgesteld door Noord-Beveland)",
       "bronDocumentDatum": "2020-11-23",
       "bronLink": null,
-      "geverifieerdOp": "2026-09-28"
+      "geverifieerdOp": "2026-12-21"
     },
     "Oost Gelre": {
       "opmerkingen": "De Nota bodembeheer regio Achterhoek (§2.5.11: bij toepassingseis Wonen geen PFAS boven de landelijke achtergrondwaarden) is door de andere zeven Achterhoekse gemeenten vastgesteld. Van Oost Gelre staat geen PFAS- of bodempublicatie in de officiële bekendmakingen (nagezocht 2026-09-28). Het dashboard toont het landelijk kader; controleer bij de gemeente of de ODA.",
