@@ -498,11 +498,11 @@
         "landbouwNatuur": 1.4
       },
       "omgevingsdienst": "Omgevingsdienst Zuid-Holland Zuid",
-      "opmerkingen": "Molenlanden ligt in PFOA-toepassingszone B van Zuid-Holland Zuid. Voor grond die uit zone B komt én in zone B wordt toegepast, gelden voor landbouw/natuur (en moes- en volkstuinen) lokale kwaliteitseisen: PFOA 2,3 en PFOS 2,4 µg/kg ds. Wonen en industrie volgen het landelijk kader. Onder voorwaarden is maatwerk met hogere waarden mogelijk. Vastgelegd via een voorbereidingsbesluit met voorbeschermingsregels bodem.",
+      "opmerkingen": "Molenlanden ligt in PFOA-toepassingszone B van Zuid-Holland Zuid. Voor grond die uit zone B komt én in zone B wordt toegepast, gelden voor landbouw/natuur (en moes- en volkstuinen) lokale kwaliteitseisen: PFOA 2,3 en PFOS 2,4 µg/kg ds. Wonen en industrie volgen het landelijk kader. Onder voorwaarden is maatwerk met hogere waarden mogelijk. Vastgelegd in het TAM-omgevingsplan hoofdstuk 22a art. 5.11, in werking 4 november 2025.",
       "bronLink": "https://www.ozhz.nl/dossiers/pfasengrondverzet/",
-      "bronDocument": "gmb-2025-267002",
-      "bronDocumentTitel": "Voorbereidingsbesluit met voorbeschermingsregels bodem gemeente Molenlanden 2025",
-      "bronDocumentDatum": "2025-06-27",
+      "bronDocument": "gmb-2025-426901",
+      "bronDocumentTitel": "TAM-omgevingsplan gemeente Molenlanden, hoofdstuk 22a",
+      "bronDocumentDatum": "2025-11-04",
       "geverifieerdOp": "2026-09-26"
     },
     "Montferland": {
@@ -593,10 +593,10 @@
       "genx": {
         "wonen": 3.0,
         "industrie": 3.0,
-        "landbouwNatuur": 1.4
+        "landbouwNatuur": 0.8
       },
       "omgevingsdienst": "Omgevingsdienst Utrecht",
-      "opmerkingen": "Bodemkwaliteitskaart 2024: voor PFAS-houdende grond uit Nieuwegein (bodemlaag 0–1 m-mv) geldt bij landbouw/natuur een lokale maximale waarde voor PFOA van 3,8 µg/kg ds; overige PFAS 1,4. Voor grond van buiten Nieuwegein en voor dieper ontgraven grond geldt het landelijk kader.",
+      "opmerkingen": "Bodemkwaliteitskaart 2024: voor PFAS-houdende grond uit Nieuwegein (bodemlaag 0–1 m-mv) geldt bij landbouw/natuur een lokale maximale waarde voor PFOA van 3,8 µg/kg ds; overige PFAS 0,8 (elke andere PFAS, notitie 12 december 2019 tabel 5.1). Voor grond van buiten Nieuwegein en voor dieper ontgraven grond geldt het landelijk kader.",
       "bronLink": "https://www.nieuwegein.nl/wonen-en-leefomgeving/milieu/bodem-en-ondergrond/pfas",
       "bronDocument": "https://www.nieuwegein.nl/fileadmin/gemeente_nieuwegein/Wonen_en_leefomgeving/Milieu/Bodemkwaliteitskaart-2024.pdf",
       "bronDocumentTitel": "Bodemkwaliteitskaart 2024 gemeente Nieuwegein",
@@ -940,7 +940,7 @@
       "genx": {
         "wonen": 3.0,
         "industrie": 3.0,
-        "landbouwNatuur": 1.4
+        "landbouwNatuur": 0.8
       },
       "opmerkingen": "Aanvulling Nota bodembeheer 2017-2027 met lokale maximale waarden PFAS (college 7 april 2020; in 2026 in het omgevingsplan nog als geldend beleid genoemd): voor landbouw/natuur gelden de lokale achtergrondwaarden PFOS 2,19 · PFOA 4,35 µg/kg ds; de hele gemeente is één zone, voor de bovenste meter. Voor overige PFAS geldt de landelijke achtergrondwaarde (in 2020: 0,8). Wonen en industrie volgen het landelijk kader. Grond van buiten Utrecht moet voor alle functies aan 2,19 / 4,35 / 0,8 voldoen (tabel 1 van de bijlage).",
       "bronLink": null,
@@ -1396,30 +1396,6 @@
       "bronDocumentDatum": "2024-01-18",
       "geverifieerdOp": "2026-09-28"
     },
-    "Borsele": {
-      "regio": "Bevelanden en Tholen",
-      "pfos": {
-        "wonen": 3,
-        "industrie": 3,
-        "landbouwNatuur": 1.5
-      },
-      "pfoa": {
-        "wonen": 7,
-        "industrie": 7,
-        "landbouwNatuur": 1.9
-      },
-      "genx": {
-        "wonen": 3,
-        "industrie": 3,
-        "landbouwNatuur": 1.4
-      },
-      "opmerkingen": "Nota bodembeheer gemeente Borsele 2023 (art. 9), voortbouwend op de door Borsele vastgestelde Bodemkwaliteitskaart PFAS Bevelanden en Tholen (gmb-2020-254842). Binnen 200 m langs de Westerschelde gelden eigen normen (art. 10), zie de nota. Voor grond uit de regio Bevelanden en Tholen (Borsele, Goes, Kapelle, Noord-Beveland, Reimerswaal, Tholen) geldt waar voor de overige stoffen de achtergrondwaarde de toepassingseis is, tot 2,0 m-mv: PFOS 1,5 · PFOA 1,9 · overige PFAS 1,4 µg/kg ds (de 95-percentielwaarde van de zone PFAS West Bevelanden en Tholen). Bij toepassingseis Wonen of Industrie: landelijk kader (PFOS 3 · PFOA 7 · overige 3). Grond van buiten de regio en dieper dan 2 m-mv: landelijke achtergrondwaarden.",
-      "bronLink": null,
-      "bronDocument": "gmb-2024-227327",
-      "bronDocumentTitel": "Nota bodembeheer gemeente Borsele 2023",
-      "bronDocumentDatum": "2024-05-28",
-      "geverifieerdOp": "2026-09-28"
-    },
     "Goes": {
       "regio": "Bevelanden en Tholen",
       "pfos": {
@@ -1442,30 +1418,6 @@
       "bronDocument": "gmb-2022-464666",
       "bronDocumentTitel": "Rectificatie: Nota bodembeheer gemeente Goes geactualiseerde versie 2022",
       "bronDocumentDatum": "2022-10-19",
-      "geverifieerdOp": "2026-09-28"
-    },
-    "Noord-Beveland": {
-      "regio": "Bevelanden en Tholen",
-      "pfos": {
-        "wonen": 3,
-        "industrie": 3,
-        "landbouwNatuur": 1.5
-      },
-      "pfoa": {
-        "wonen": 7,
-        "industrie": 7,
-        "landbouwNatuur": 1.9
-      },
-      "genx": {
-        "wonen": 3,
-        "industrie": 3,
-        "landbouwNatuur": 1.4
-      },
-      "opmerkingen": "Bodemkwaliteitskaart PFAS gemeente Noord-Beveland, vastgesteld door het college op 22 september 2020, hoofdstuk 4 en bijlage 11; de Bodemkwaliteitskaart landbodem 2026 (gmb-2026-19880) verwijst er nog naar als geldende PFAS-normering. Voor grond uit de regio Bevelanden en Tholen (Borsele, Goes, Kapelle, Noord-Beveland, Reimerswaal, Tholen) geldt waar voor de overige stoffen de achtergrondwaarde de toepassingseis is, tot 2,0 m-mv: PFOS 1,5 · PFOA 1,9 · overige PFAS 1,4 µg/kg ds (de 95-percentielwaarde van de zone PFAS West Bevelanden en Tholen). Bij toepassingseis Wonen of Industrie: landelijk kader (PFOS 3 · PFOA 7 · overige 3). Grond van buiten de regio en dieper dan 2 m-mv: landelijke achtergrondwaarden.",
-      "bronLink": null,
-      "bronDocument": "gmb-2020-304142",
-      "bronDocumentTitel": "Bodemkwaliteitskaart PFAS gemeente Noord-Beveland",
-      "bronDocumentDatum": "2020-11-23",
       "geverifieerdOp": "2026-09-28"
     }
   },
@@ -1575,6 +1527,8 @@
     "gmb-2022-59141": "De Ronde Venen, Ontwerpnota Bodembeheer (2022): nooit vastgesteld. Volgens het register lokale regelgeving geldt nog de Nota Bodembeheer regio Noordwest-Utrecht (2015, CVDR374943), zonder PFAS-beleid; de ODRU-nota is hier niet vastgesteld. Landelijk kader. Nagelezen 2026-09-28.",
     "gmb-2020-65326": "Nissewaard, lokale maximale waarden PFAS (2020, PFOA 1,24 · PFOS 1,10 · overig 0,80): de geldende Nota bodembeheer Nissewaard (CVDR627898) volgt het handelingskader en neemt wijzigingen daarvan over; de waarden van 2020 staan niet als geldende regeling in het register. Landelijk kader. Nagelezen 2026-09-28.",
     "gmb-2020-43530": "Nissewaard, lokale maximale waarden PFAS (2020, PFOA 1,24 · PFOS 1,10 · overig 0,80): de geldende Nota bodembeheer Nissewaard (CVDR627898) volgt het handelingskader en neemt wijzigingen daarvan over; de waarden van 2020 staan niet als geldende regeling in het register. Landelijk kader. Nagelezen 2026-09-28.",
-    "gmb-2026-583253": "Lansingerland, regionale nota bodembeheer (in werking 15 december 2026): tabel 4.2 ontbreekt in de publicatie, maar de identieke regionale nota (gmb-2021-339421, Maassluis/Vlaardingen) en de Lansingerland-tekst geven het landelijk kader: wonen/industrie boven grondwater tot 2,0 m-mv PFOA 7,0, PFOS 3,0, elke andere PFAS 3,0; landbouw/natuur, onder grondwater en/of dieper dan 2,0 m-mv en verspreiden onderhoudsbaggerspecie PFOA 1,9, PFOS 1,4, elke andere PFAS 1,4 µg/kg ds. Nagelezen 2026-12-21."
+    "gmb-2026-583253": "Lansingerland, regionale nota bodembeheer (in werking 15 december 2026): tabel 4.2 ontbreekt in de publicatie, maar de identieke regionale nota (gmb-2021-339421, Maassluis/Vlaardingen) en de Lansingerland-tekst geven het landelijk kader: wonen/industrie boven grondwater tot 2,0 m-mv PFOA 7,0, PFOS 3,0, elke andere PFAS 3,0; landbouw/natuur, onder grondwater en/of dieper dan 2,0 m-mv en verspreiden onderhoudsbaggerspecie PFOA 1,9, PFOS 1,4, elke andere PFAS 1,4 µg/kg ds. Nagelezen 2026-12-21.",
+    "gmb-2024-227327": "Borsele, Nota bodembeheer 2023 art. 9: toepassingseisen PFOS 1,4, PFOA 1,9, overige PFAS 1,4 µg/kg ds waar de achtergrondwaarde de eis is, wonen/industrie landelijk kader; geen afwijking van het kader (binnen 200 m langs de Westerschelde gelden eigen normen, art. 10). Nagelezen 2026-12-21.",
+    "gmb-2026-19880": "Noord-Beveland, Bodemkwaliteitskaart landbodem 2025: PFAS-eisen PFOS 1,4, PFOA 1,9, overige PFAS 1,4 µg/kg ds tot 2,0 m-mv waar de achtergrondwaarde de eis is, wonen/industrie landelijk kader; vervangt de 1,5 uit de BKK PFAS 2020. Geen afwijking van het kader. Nagelezen 2026-12-21."
   }
 }

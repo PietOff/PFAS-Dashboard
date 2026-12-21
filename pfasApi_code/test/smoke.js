@@ -767,7 +767,11 @@ test('het landelijk kader volgt het handelingskader PFAS (dec 2023)', () => {
 
   // Een gecureerde afwijking die op GenX gelijk is aan het oude, foute kader
   // is vrijwel zeker een kopie daarvan en geen echte lokale waarde.
+  // Uitzondering: Utrecht (aanvulling 2020 tabel 1) en Nieuwegein (notitie
+  // 12-12-2019 tabel 5.1) stellen 0,8 voor overige PFAS echt lokaal vast.
+  const genx08Vastgesteld = new Set(['Utrecht', 'Nieuwegein']);
   for (const [naam, d] of Object.entries(afwijkend)) {
+    if (genx08Vastgesteld.has(naam)) continue;
     assert.notStrictEqual(d.genx.landbouwNatuur, 0.8, `${naam}: GenX landbouw/natuur 0,8 is het oude kader`);
   }
 
@@ -1060,8 +1064,9 @@ test('de nagelezen getallen staan zoals in de besluiten', () => {
     // Nota bodembeheer Tholen 2022 art. 5 / Reimerswaal 2023 art. 10
     ['Tholen', 'pfos', 'landbouwNatuur', 1.5], ['Reimerswaal', 'pfos', 'landbouwNatuur', 3],
     // Bodemkwaliteitskaart PFAS Bevelanden en Tholen 2020: grond uit de regio, PFOS 1,5
-    ['Goes', 'pfos', 'landbouwNatuur', 1.5], ['Noord-Beveland', 'pfos', 'landbouwNatuur', 1.5],
-    ['Borsele', 'pfos', 'landbouwNatuur', 1.5], ['Goes', 'pfoa', 'wonen', 7],
+    ['Goes', 'pfos', 'landbouwNatuur', 1.5], ['Goes', 'pfoa', 'wonen', 7],
+    // Utrecht aanvulling 2020 tabel 1 / Nieuwegein notitie 2019 tabel 5.1: overige PFAS 0,8
+    ['Utrecht', 'genx', 'landbouwNatuur', 0.8], ['Nieuwegein', 'genx', 'landbouwNatuur', 0.8],
     // Nota bodembeheer regio Achterhoek §2.5.11, vastgesteld door de buurgemeenten
     ['Doetinchem', 'pfos', 'wonen', 1.4], ['Bronckhorst', 'pfoa', 'wonen', 1.9],
     ['Aalten', 'pfoa', 'industrie', 7],
